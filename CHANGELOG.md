@@ -1,3 +1,12 @@
+## [2.0.30](https://github.com/admiralcloud/ac-file-extensions/compare/v2.0.29..v2.0.30) (2026-11-29 14:16:17)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [6b540736cd81faf9c8bc3343aca296e4e7d4d2d6](https://github.com/admiralcloud/ac-file-extensions/commit/6b540736cd81faf9c8bc3343aca296e4e7d4d2d6)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [2.0.29](https://github.com/admiralcloud/ac-file-extensions/compare/v2.0.28..v2.0.29) (2026-10-16 15:07:58)
 
 
